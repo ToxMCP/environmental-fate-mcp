@@ -7,12 +7,35 @@
 [![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![MCP](https://img.shields.io/badge/MCP-JSON--RPC-informational)](https://modelcontextprotocol.io/)
 
-> Part of **ToxMCP** Suite -> https://github.com/ToxMCP/toxmcp
+**Environmental Fate MCP estimates how chemical concentrations change over time in water, soil and air.** Ask an AI assistant to compare release scenarios, see how the assumed half-life affects the result and trace each estimate back to its inputs.
 
-**Governed MCP server for auditable environmental release-to-concentration screening, scientific review, and downstream regulatory handoff packaging.**
-Environmental Fate MCP is one bounded module inside the broader ToxMCP suite. It turns environmental release assumptions into deterministic and bounded probabilistic concentration surfaces, scientific review packets, scientific methods dossiers, and downstream handoff artifacts without taking over direct human dose, dietary intake, PBPK execution, final risk characterization, or model-native external engine execution as the public contract.
+[Quick start](#quick-start) · [Worked scenarios](./docs/workflow_cookbook.md) · [ToxMCP suite](https://github.com/ToxMCP/toxmcp)
 
-The v0.6.0 migration candidate uses stable MCP SDK 2.2.0 and the 2026-07-28 protocol, while preserving the complete catalog for SDK1 clients over stdio, HTTP, and SSE. The published stable release remains v0.5.1 until this candidate is reviewed and released. See [the SDK2 migration guide](docs/mcp-sdk2-migration.md) for hosted gateway settings and Python embedding changes.
+<details>
+<summary>Could a month-end water sample miss the higher peak?</summary>
+
+A plant releases 30 kg of an ingredient into surface water. In this **fictional example**, the release happens either during one day of cleaning or steadily over 30 days.
+
+On day 30, the steady release gives the higher concentration, **32.5 ng/L** versus **15.4 ng/L**.
+
+![Modelled concentrations in water. The one-day release peaks at 58.6 ng/L on day 1. The steady release overtakes it between days 19 and 20 and peaks at 32.5 ng/L on day 30.](./docs/figures/release-timing.svg)
+
+**The one-day release peaked 81% higher.** It reached 58.6 ng/L on day 1. To catch that peak, the monitoring team would need to check the cleaning schedule before choosing a sampling date.
+
+The [screening model](./docs/model_applicability_limits.md) assumes 500 million m³ of well-mixed water, a 15-day half-life and no flushing. Local flow and mixing will affect the timing at a real site.
+
+</details>
+
+<details>
+<summary>Does the ranking change if water flows through the system?</summary>
+
+In a second run, the [experimental model](./docs/workflow_cookbook.md#2-advective-challenge-review) also lets water carry the ingredient out of the system. With a 20-day water residence time, the estimated peaks are **57.2 ng/L** for the one-day release and **19.6 ng/L** for the steady release.
+
+The ratio of the two peaks rises from **1.8 to 2.9** because more of the ingredient leaves while the steady release is still underway. Residence time is an assumption to check against site data.
+
+</details>
+
+At [in4R](https://www.in4r.ai/services/next-generation-risk-assessment), [Ivo Djidrovski, PhD](https://www.in4r.ai/founder) helps environmental teams compare release scenarios and decide which assumptions to check against monitoring data.
 
 ## Architecture
 
@@ -75,7 +98,9 @@ The released server is broader than a simple concentration calculator, but the b
 - `PBPK MCP` owns internal dose / toxicokinetic simulation after an external concentration or exposure object is already defined.
 - The server is deterministic-first, with an additive probabilistic percentile lane, governed external-result normalization, scalar erosion/sediment transport screening, experimental fugacity equilibrium screening, and reviewer-facing validation fit diagnostics; it is not a general-purpose GIS dispersion or hydrologic routing engine, final-risk engine, calibration engine, Level III engine, or public wrapper around branded external model payloads.
 
-## What's in v0.6.0 (SDK2 candidate)
+## What's in v0.6.0
+
+[Version 0.6.0](https://github.com/ToxMCP/environmental-fate-mcp/releases/tag/v0.6.0) uses MCP SDK 2.2.0 and protocol version 2026-07-28. SDK1 clients can still use the full tool catalogue over stdio, HTTP and SSE. See the [SDK2 migration guide](./docs/mcp-sdk2-migration.md) for gateway settings and Python embedding changes.
 
 - Deterministic `reference_mass_balance` screening with finite-duration and bounded time-bucket concentration estimation
 - Governed medium-specific temperature correction for degradation half-lives, anchored to a 25 °C reference with bounded screening-range behavior
@@ -100,7 +125,7 @@ The released server is broader than a simple concentration calculator, but the b
 
 ## Release snapshot
 
-Current local release verification and generated `v0.6.0` candidate artifacts report:
+The verification results and generated artifacts for `v0.6.0` show the following.
 
 - `277` repository test functions
 - `143` JSON schemas

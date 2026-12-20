@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="340" viewBox="0 0 840 340" role="img" aria-labelledby="name description" font-family="Arial, Helvetica, sans-serif">
+<title id="name">Same mass, different release schedules</title><desc id="description">The single-day release reaches 58.6 ng/L at day 1, falling to 15.4 by day 30. The month-long release reaches 32.5 on day 30.</desc>
+<rect x="0" y="0" width="840" height="340" rx="14" fill="#0b151f"/>
+<text x="24" y="35" text-anchor="start" font-size="22" fill="#edf5fc" font-weight="600">Water concentration (ng/L)</text>
+<path d="M452 28 L490 28" stroke="#81e6d0" stroke-width="4" stroke-dasharray="none" fill="none"/>
+<text x="502" y="35" text-anchor="start" font-size="21" fill="#81e6d0" font-weight="500">One day</text>
+<path d="M644 28 L682 28" stroke="#f4c783" stroke-width="4" stroke-dasharray="10 6" fill="none"/>
+<text x="694" y="35" text-anchor="start" font-size="21" fill="#f4c783" font-weight="500">30 days</text>
+<path d="M68 282.0 L739.4 282.0" stroke="#314051" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="50" y="289.0" text-anchor="end" font-size="19" fill="#b1c4d2" font-weight="500">0</text>
+<path d="M68 213.39999999999998 L739.4 213.39999999999998" stroke="#314051" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="50" y="220.39999999999998" text-anchor="end" font-size="19" fill="#b1c4d2" font-weight="500">20</text>
+<path d="M68 144.79999999999998 L739.4 144.79999999999998" stroke="#314051" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="50" y="151.79999999999998" text-anchor="end" font-size="19" fill="#b1c4d2" font-weight="500">40</text>
+<path d="M68 76.19999999999999 L739.4 76.19999999999999" stroke="#314051" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="50" y="83.19999999999999" text-anchor="end" font-size="19" fill="#b1c4d2" font-weight="500">60</text>
+<text x="68.0" y="314" text-anchor="middle" font-size="19" fill="#b1c4d2" font-weight="500">0</text>
+<text x="179.89999999999998" y="314" text-anchor="middle" font-size="19" fill="#b1c4d2" font-weight="500">5</text>
+<text x="291.79999999999995" y="314" text-anchor="middle" font-size="19" fill="#b1c4d2" font-weight="500">10</text>
+<text x="403.7" y="314" text-anchor="middle" font-size="19" fill="#b1c4d2" font-weight="500">15</text>
+<text x="515.5999999999999" y="314" text-anchor="middle" font-size="19" fill="#b1c4d2" font-weight="500">20</text>
+<text x="627.5" y="314" text-anchor="middle" font-size="19" fill="#b1c4d2" font-weight="500">25</text>
+<text x="739.4" y="314" text-anchor="middle" font-size="19" fill="#b1c4d2" font-weight="500">30</text>
+<text x="817" y="314" text-anchor="end" font-size="19" fill="#b1c4d2" font-weight="500">Day</text>
+<polyline points="68.00,282.00 90.38,275.30 95.97,273.67 112.76,268.89 123.95,265.80 135.14,262.78 151.93,258.38 157.52,256.95 179.90,251.37 202.28,246.05 207.88,244.76 224.66,240.97 235.85,238.52 247.04,236.12 263.82,232.63 269.42,231.49 291.80,227.07 314.18,222.84 319.77,221.82 336.56,218.81 347.75,216.86 358.94,214.96 375.72,212.19 381.32,211.28 403.70,207.77 426.08,204.42 431.68,203.61 448.46,201.22 459.65,199.68 470.84,198.16 487.62,195.96 493.22,195.25 515.60,192.46 537.98,189.80 543.58,189.15 560.36,187.26 571.55,186.03 582.74,184.83 599.52,183.09 605.12,182.52 627.50,180.31 649.88,178.19 655.48,177.68 672.26,176.18 683.45,175.20 694.64,174.25 711.42,172.87 739.40,170.66" stroke="#f4c783" stroke-dasharray="10 5" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="739.4" cy="170.66001021939422" r="6.5" fill="#f4c783" stroke="#0b151f" stroke-width="2"/>
+<text x="752.4" y="178.66001021939422" text-anchor="start" font-size="22" fill="#f4c783" font-weight="600">32.5</text>
+<polyline points="68.00,282.00 90.38,80.88 95.97,83.19 112.76,89.96 123.95,94.35 135.14,98.64 151.93,104.88 157.52,106.92 179.90,114.82 202.28,122.37 207.88,124.21 224.66,129.58 235.85,133.06 247.04,136.46 263.82,141.42 269.42,143.04 291.80,149.31 314.18,155.30 319.77,156.76 336.56,161.03 347.75,163.79 358.94,166.49 375.72,170.42 381.32,171.70 403.70,176.69 426.08,181.44 431.68,182.60 448.46,185.98 459.65,188.18 470.84,190.32 487.62,193.44 493.22,194.46 515.60,198.41 537.98,202.19 543.58,203.10 560.36,205.79 571.55,207.53 582.74,209.23 599.52,211.71 605.12,212.52 627.50,215.66 649.88,218.65 655.48,219.38 672.26,221.51 683.45,222.89 694.64,224.24 711.42,226.21 739.40,229.34" stroke="#81e6d0" stroke-dasharray="none" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90.38" cy="80.88258563508901" r="6.5" fill="#81e6d0" stroke="#0b151f" stroke-width="2"/>
+<text x="103.38" y="66.88258563508901" text-anchor="start" font-size="22" fill="#81e6d0" font-weight="600">58.6 on day 1</text>
+<circle cx="739.4" cy="229.342728484687" r="6.5" fill="#81e6d0" stroke="#0b151f" stroke-width="2"/>
+<text x="752.4" y="237.342728484687" text-anchor="start" font-size="22" fill="#81e6d0" font-weight="600">15.4</text>
+</svg>
