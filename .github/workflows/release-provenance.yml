@@ -30,27 +30,33 @@ jobs:
       - name: Resolve release tag
         id: release
         shell: bash
+        env:
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+          REQUESTED_TAG: ${{ inputs.tag }}
+          REQUESTED_UPLOAD: ${{ inputs.upload_to_release }}
         run: |
-          if [[ "${{ github.event_name }}" == "release" ]]; then
-            tag="${{ github.event.release.tag_name }}"
+          if [[ "$GITHUB_EVENT_NAME" == "release" ]]; then
+            tag="$RELEASE_TAG"
             upload_to_release="true"
           else
-            tag="${{ inputs.tag }}"
-            upload_to_release="${{ inputs.upload_to_release }}"
+            tag="$REQUESTED_TAG"
+            upload_to_release="$REQUESTED_UPLOAD"
           fi
           if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
             echo "::error::Release tag must look like vX.Y.Z; got '$tag'."
             exit 1
           fi
-          echo "tag=$tag" >> "$GITHUB_OUTPUT"
-          echo "version=${tag#v}" >> "$GITHUB_OUTPUT"
-          echo "upload_to_release=$upload_to_release" >> "$GITHUB_OUTPUT"
+          {
+            echo "tag=$tag"
+            echo "version=${tag#v}"
+            echo "upload_to_release=$upload_to_release"
+          } >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ steps.release.outputs.tag }}
 
-      - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
       - name: Validate release metadata
         shell: bash
@@ -95,7 +101,7 @@ jobs:
           cp "docs/releases/${tag}/scientific-trust-pack.md" "release-assets/${tag}-scientific-trust-pack.md"
           (
             cd release-assets
-            sha256sum * | sort -k2 > RELEASE_ASSET_SHA256SUMS
+            sha256sum -- * | sort -k2 > RELEASE_ASSET_SHA256SUMS
           )
 
       - name: Attest release assets
