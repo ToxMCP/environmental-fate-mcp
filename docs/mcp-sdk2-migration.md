@@ -1,7 +1,7 @@
-# Stable MCP SDK2 migration candidate
+# Stable MCP SDK2 migration
 
-The v0.6.0 candidate pins Python MCP SDK 2.2.0 and supports the modern
-2026-07-28 protocol. The published release remains v0.5.1. This change does
+Version 0.6.0 pins Python MCP SDK 2.2.0 and supports the modern
+2026-07-28 protocol. This change does
 not publish packages or deploy hosted services.
 
 ## Existing MCP clients

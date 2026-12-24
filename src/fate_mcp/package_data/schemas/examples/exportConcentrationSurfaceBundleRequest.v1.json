@@ -939,16 +939,16 @@
     "dependencies": [
       {
         "name": "environmental-fate-mcp",
-        "version": "0.6.0",
+        "version": "0.6.1",
         "role": "producer"
       },
       {
         "name": "reference_mass_balance",
-        "version": "0.6.0",
+        "version": "0.6.1",
         "role": "model_family"
       }
     ],
-    "integrity_hash": "8800828dd608342aa07f3043208316de2ad10089abd738b42ff690cb55219b8a",
+    "integrity_hash": "1a399376d045b5d0ee8827eeb1d788a34c504f37f96934211f07ca19b08c98c3",
     "regulatory_use_disclaimer": "This output is a concentration surface. It is not a human dose, risk quotient, or regulatory decision. Downstream translation to dose requires Direct-Use Exposure MCP or equivalent."
   }
 }

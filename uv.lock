@@ -372,12 +372,13 @@ wheels = [
 
 [[package]]
 name = "environmental-fate-mcp"
-version = "0.6.0"
+version = "0.6.1"
 source = { editable = "." }
 dependencies = [
     { name = "anyio" },
     { name = "cryptography" },
     { name = "mcp", extra = ["cli"] },
+    { name = "opentelemetry-api" },
     { name = "pydantic" },
     { name = "pydantic-settings" },
     { name = "pyjwt", extra = ["crypto"] },
@@ -403,6 +404,7 @@ requires-dist = [
     { name = "anyio", specifier = ">=4.14.2,<5.0.0" },
     { name = "cryptography", specifier = ">=50.0.1" },
     { name = "mcp", extras = ["cli"], specifier = "==2.2.0" },
+    { name = "opentelemetry-api", specifier = ">=1.45.2,<2.0" },
     { name = "pydantic", specifier = ">=2.8,<3.0" },
     { name = "pydantic-settings", specifier = ">=2.14.2,<3.0.0" },
     { name = "pyjwt", extras = ["crypto"], specifier = ">=2.15.0,<3.0.0" },

@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-24
+
+### Security
+- Require opentelemetry-api 1.45.2 or newer in the package metadata and lock, excluding versions affected by CVE-2026-114603 and CVE-2026-126360.
+- Refresh certifi in the isolated legacy client lock.
+
+### Changed
+- Pin CI actions to verified upstream releases.
+- Compare peak and month-end water concentrations in the README.
+
+## [0.6.0] - 2026-10-02
+
+### Added
+- Move to the stable MCP Python SDK 2.2.0 and protocol 2026-07-28, retaining SDK1 clients. See `docs/mcp-sdk2-migration.md`.
+
 ## [0.5.1] - 2026-10-01
 
 ### Security

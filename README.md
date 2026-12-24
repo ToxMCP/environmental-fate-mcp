@@ -98,9 +98,9 @@ The released server is broader than a simple concentration calculator, but the b
 - `PBPK MCP` owns internal dose / toxicokinetic simulation after an external concentration or exposure object is already defined.
 - The server is deterministic-first, with an additive probabilistic percentile lane, governed external-result normalization, scalar erosion/sediment transport screening, experimental fugacity equilibrium screening, and reviewer-facing validation fit diagnostics; it is not a general-purpose GIS dispersion or hydrologic routing engine, final-risk engine, calibration engine, Level III engine, or public wrapper around branded external model payloads.
 
-## What's in v0.6.0
+## What's in v0.6.1
 
-[Version 0.6.0](https://github.com/ToxMCP/environmental-fate-mcp/releases/tag/v0.6.0) uses MCP SDK 2.2.0 and protocol version 2026-07-28. SDK1 clients can still use the full tool catalogue over stdio, HTTP and SSE. See the [SDK2 migration guide](./docs/mcp-sdk2-migration.md) for gateway settings and Python embedding changes.
+Version 0.6.1 is a maintenance patch that requires a patched `opentelemetry-api`. It keeps every tool, schema and scientific default from [version 0.6.0](https://github.com/ToxMCP/environmental-fate-mcp/releases/tag/v0.6.0), which uses MCP SDK 2.2.0 and protocol version 2026-07-28. SDK1 clients can still use the full tool catalogue over stdio, HTTP and SSE. See the [SDK2 migration guide](./docs/mcp-sdk2-migration.md) for gateway settings and Python embedding changes.
 
 - Deterministic `reference_mass_balance` screening with finite-duration and bounded time-bucket concentration estimation
 - Governed medium-specific temperature correction for degradation half-lives, anchored to a 25 °C reference with bounded screening-range behavior
@@ -125,7 +125,7 @@ The released server is broader than a simple concentration calculator, but the b
 
 ## Release snapshot
 
-The verification results and generated artifacts for `v0.6.0` show the following.
+The verification results and generated artifacts for `v0.6.1` show the following.
 
 - `277` repository test functions
 - `143` JSON schemas
@@ -223,12 +223,12 @@ See:
 - [docs/scientific_follow_up.md](./docs/scientific_follow_up.md)
 - [docs/agent_evaluations.md](./docs/agent_evaluations.md)
 - [docs/public_release_guide.md](./docs/public_release_guide.md)
-- [docs/releases/v0.6.0/scientific-trust-pack.md](./docs/releases/v0.6.0/scientific-trust-pack.md)
+- [docs/releases/v0.6.1/scientific-trust-pack.md](./docs/releases/v0.6.1/scientific-trust-pack.md)
 - [docs/release_provenance.md](./docs/release_provenance.md)
 - [CHANGELOG.md](./CHANGELOG.md)
 - [MIGRATION.md](./MIGRATION.md)
 - [docs/regulatory_quick_start.md](./docs/regulatory_quick_start.md)
-- [docs/releases/v0.6.0/release-notes.md](./docs/releases/v0.6.0/release-notes.md)
+- [docs/releases/v0.6.1/release-notes.md](./docs/releases/v0.6.1/release-notes.md)
 
 ## Governance
 
